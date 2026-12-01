@@ -1,6 +1,6 @@
 # Awesome-Zero-Trust-Device-Client
 
-# Top Zero Trust Device Client Ecosystem
+## Top Zero Trust Device Client Ecosystem
 
 **Curated List of SaaS Products & Open-Source GitHub Projects**  
 *Focused on Endpoint Agents, Device Posture & Secure Network Access*  
