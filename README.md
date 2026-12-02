@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=whiee" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Zero-Trust-Device-Client/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Zero-Trust-Device-Client?style=flat-square&color=gold" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Zero-Trust-Device-Client/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Zero-Trust-Device-Client?style=flat-square&color=gold" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Zero-Trust-Device-Client/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Zero-Trust-Device-Client?style=flat-square&color=blue" alt="GitHub forks"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Zero-Trust-Device-Client/blob/main/LICENSE"><img src="https://img.shields.io/github/license/ishandutta2007/Awesome-Zero-Trust-Device-Client?style=flat-square&color=green" alt="License"/></a>
   <a href="#-how-to-contribute"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
@@ -67,72 +67,72 @@ Whether you are an enterprise security architect evaluating **Cloudflare One (WA
 
 ## 🔓 Open-Source GitHub Projects (Sorted by Stars)
 
-> Every repository below is verified via GitHub and sorted in **descending order by star count**. Click any star badge to visit that project's GitHub Stargazers page!
+> Every repository below is verified via GitHub and sorted in **descending order by Stars_Count**. Click any Stars_Badge to visit that project's GitHub Stargazers page!
 
-- **[Headscale](https://github.com/juanfont/headscale)** [![GitHub stars](https://img.shields.io/github/stars/juanfont/headscale?style=social&color=white)](https://github.com/juanfont/headscale/stargazers)  
+- **[Headscale](https://github.com/juanfont/headscale)** [![GitHub_Stars](https://img.shields.io/github/stars/juanfont/headscale?style=social&color=white)](https://github.com/juanfont/headscale/stargazers)  
   Self-hosted, open-source implementation of the Tailscale control server (`BSD-3-Clause`). Pairs directly with the official open-source Tailscale endpoint clients for full control over WireGuard mesh coordination and ACLs without SaaS lock-in.
 
-- **[Tailscale Client](https://github.com/tailscale/tailscale)** [![GitHub stars](https://img.shields.io/github/stars/tailscale/tailscale?style=social&color=white)](https://github.com/tailscale/tailscale/stargazers)  
+- **[Tailscale Client](https://github.com/tailscale/tailscale)** [![GitHub_Stars](https://img.shields.io/github/stars/tailscale/tailscale?style=social&color=white)](https://github.com/tailscale/tailscale/stargazers)  
   Official open-source WireGuard mesh client, CLI (`tailscale`), and node daemon (`tailscaled`) (`BSD-3-Clause`). Works seamlessly with both Tailscale's control plane and self-hosted Headscale deployments across Linux, macOS, Windows, and mobile.
 
-- **[NetBird Client](https://github.com/netbirdio/netbird)** [![GitHub stars](https://img.shields.io/github/stars/netbirdio/netbird?style=social&color=white)](https://github.com/netbirdio/netbird/stargazers)  
+- **[NetBird Client](https://github.com/netbirdio/netbird)** [![GitHub_Stars](https://img.shields.io/github/stars/netbirdio/netbird?style=social&color=white)](https://github.com/netbirdio/netbird/stargazers)  
   Zero Trust overlay network client powered by peer-to-peer WireGuard with SSO, MFA, granular access policies, and posture checks (OS version, client version, running processes) via outbound-only connections.
 
-- **[Authelia](https://github.com/authelia/authelia)** [![GitHub stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
+- **[Authelia](https://github.com/authelia/authelia)** [![GitHub_Stars](https://img.shields.io/github/stars/authelia/authelia?style=social&color=white)](https://github.com/authelia/authelia/stargazers)  
   Open-source authentication and authorization server (`Apache-2.0`) providing SSO, MFA (WebAuthn/TOTP), and OpenID Connect for reverse proxies in clientless Zero Trust access stacks.
 
-- **[Pangolin](https://github.com/fosrl/pangolin)** [![GitHub stars](https://img.shields.io/github/stars/fosrl/pangolin?style=social&color=white)](https://github.com/fosrl/pangolin/stargazers)  
+- **[Pangolin](https://github.com/fosrl/pangolin)** [![GitHub_Stars](https://img.shields.io/github/stars/fosrl/pangolin?style=social&color=white)](https://github.com/fosrl/pangolin/stargazers)  
   Modern self-hosted tunneled reverse proxy and Zero Trust access platform using WireGuard-based site-to-site and client tunnels with identity-based rules to expose private apps securely.
 
-- **[Teleport](https://github.com/gravitational/teleport)** [![GitHub stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
+- **[Teleport](https://github.com/gravitational/teleport)** [![GitHub_Stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
   Identity-first Zero Trust infrastructure access plane (`AGPL-3.0`) featuring the `tsh` endpoint client, hardware-backed Device Trust checks, and short-lived cryptographic certificates for SSH, Kubernetes, databases, and web apps.
 
-- **[Nebula](https://github.com/slackhq/nebula)** [![GitHub stars](https://img.shields.io/github/stars/slackhq/nebula?style=social&color=white)](https://github.com/slackhq/nebula/stargazers)  
+- **[Nebula](https://github.com/slackhq/nebula)** [![GitHub_Stars](https://img.shields.io/github/stars/slackhq/nebula?style=social&color=white)](https://github.com/slackhq/nebula/stargazers)  
   Scalable, Noise-protocol-based Zero Trust overlay networking client and lighthouse (`MIT`) originally created at Slack, authenticating every host via signed cryptographic certificates and group firewall rules.
 
-- **[ZeroTierOne](https://github.com/zerotier/ZeroTierOne)** [![GitHub stars](https://img.shields.io/github/stars/zerotier/ZeroTierOne?style=social&color=white)](https://github.com/zerotier/ZeroTierOne/stargazers)  
+- **[ZeroTierOne](https://github.com/zerotier/ZeroTierOne)** [![GitHub_Stars](https://img.shields.io/github/stars/zerotier/ZeroTierOne?style=social&color=white)](https://github.com/zerotier/ZeroTierOne/stargazers)  
   Cross-platform virtual Ethernet switch and mesh endpoint client with programmable flow rules, cryptographic node identity, and self-hostable network controllers.
 
-- **[cloudflared (Cloudflare Tunnel Client)](https://github.com/cloudflare/cloudflared)** [![GitHub stars](https://img.shields.io/github/stars/cloudflare/cloudflared?style=social&color=white)](https://github.com/cloudflare/cloudflared/stargazers)  
+- **[cloudflared (Cloudflare Tunnel Client)](https://github.com/cloudflare/cloudflared)** [![GitHub_Stars](https://img.shields.io/github/stars/cloudflare/cloudflared?style=social&color=white)](https://github.com/cloudflare/cloudflared/stargazers)  
   Official open-source Cloudflare Tunnel daemon and client (`Apache-2.0`) establishing outbound-only encrypted tunnels and client-side Zero Trust TCP/SSH/RDP proxy connections through Cloudflare Access.
 
-- **[AmneziaVPN Client](https://github.com/amnezia-vpn/amnezia-client)** [![GitHub stars](https://img.shields.io/github/stars/amnezia-vpn/amnezia-client?style=social&color=white)](https://github.com/amnezia-vpn/amnezia-client/stargazers)  
+- **[AmneziaVPN Client](https://github.com/amnezia-vpn/amnezia-client)** [![GitHub_Stars](https://img.shields.io/github/stars/amnezia-vpn/amnezia-client?style=social&color=white)](https://github.com/amnezia-vpn/amnezia-client/stargazers)  
   Open-source, self-hosted cross-platform desktop and mobile VPN client (`GPL-3.0`) supporting WireGuard, obfuscated AmneziaWG, OpenVPN, Cloak, and Xray for censorship-resistant private tunneling.
 
-- **[OpenNHP](https://github.com/OpenNHP/opennhp)** [![GitHub stars](https://img.shields.io/github/stars/OpenNHP/opennhp?style=social&color=white)](https://github.com/OpenNHP/opennhp/stargazers)  
+- **[OpenNHP](https://github.com/OpenNHP/opennhp)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenNHP/opennhp?style=social&color=white)](https://github.com/OpenNHP/opennhp/stargazers)  
   Lightweight, cryptography-powered Network-Infrastructure Hiding Protocol (NHP) toolkit (`Apache-2.0`, IETF draft) that enforces authentication-before-connect so IPs, ports, and domains stay invisible to unauthorized scanners.
 
-- **[Firezone](https://github.com/firezone/firezone)** [![GitHub stars](https://img.shields.io/github/stars/firezone/firezone?style=social&color=white)](https://github.com/firezone/firezone/stargazers)  
+- **[Firezone](https://github.com/firezone/firezone)** [![GitHub_Stars](https://img.shields.io/github/stars/firezone/firezone?style=social&color=white)](https://github.com/firezone/firezone/stargazers)  
   High-performance WireGuard-based Zero Trust remote access platform (`Apache-2.0`) with native Rust/Swift/Kotlin endpoint clients, IdP SSO, and fine-grained resource access policies.
 
-- **[innernet](https://github.com/tonarino/innernet)** [![GitHub stars](https://img.shields.io/github/stars/tonarino/innernet?style=social&color=white)](https://github.com/tonarino/innernet/stargazers)  
+- **[innernet](https://github.com/tonarino/innernet)** [![GitHub_Stars](https://img.shields.io/github/stars/tonarino/innernet?style=social&color=white)](https://github.com/tonarino/innernet/stargazers)  
   Rust-based private mesh network system (`MIT`) built directly on WireGuard, organizing endpoints into hierarchical CIDR blocks with fine-grained peer-to-peer association rules.
 
-- **[Pomerium](https://github.com/pomerium/pomerium)** [![GitHub stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers)  
+- **[Pomerium](https://github.com/pomerium/pomerium)** [![GitHub_Stars](https://img.shields.io/github/stars/pomerium/pomerium?style=social&color=white)](https://github.com/pomerium/pomerium/stargazers)  
   Context- and identity-aware Zero Trust access proxy (`Apache-2.0`) offering clientless web access as well as `pomerium-cli` for tunneled TCP/SSH connections and device identity checks.
 
-- **[wireguard-go](https://github.com/WireGuard/wireguard-go)** [![GitHub stars](https://img.shields.io/github/stars/WireGuard/wireguard-go?style=social&color=white)](https://github.com/WireGuard/wireguard-go/stargazers)  
+- **[wireguard-go](https://github.com/WireGuard/wireguard-go)** [![GitHub_Stars](https://img.shields.io/github/stars/WireGuard/wireguard-go?style=social&color=white)](https://github.com/WireGuard/wireguard-go/stargazers)  
   Official userspace Go implementation of the WireGuard encrypted tunnel protocol (`MIT`), serving as the cross-platform transport foundation inside Tailscale, NetBird, and custom ZTNA clients.
 
-- **[OpenZiti](https://github.com/openziti/ziti)** [![GitHub stars](https://img.shields.io/github/stars/openziti/ziti?style=social&color=white)](https://github.com/openziti/ziti/stargazers)  
+- **[OpenZiti](https://github.com/openziti/ziti)** [![GitHub_Stars](https://img.shields.io/github/stars/openziti/ziti?style=social&color=white)](https://github.com/openziti/ziti/stargazers)  
   Programmable, open-source Zero Trust overlay network (`Apache-2.0`) providing dark-service endpoints, mTLS identity enrollment, and `ziti-edge-tunnel` clients across desktop, mobile, and server environments.
 
-- **[Aether](https://github.com/CluvexStudio/Aether)** [![GitHub stars](https://img.shields.io/github/stars/CluvexStudio/Aether?style=social&color=white)](https://github.com/CluvexStudio/Aether/stargazers)  
+- **[Aether](https://github.com/CluvexStudio/Aether)** [![GitHub_Stars](https://img.shields.io/github/stars/CluvexStudio/Aether?style=social&color=white)](https://github.com/CluvexStudio/Aether/stargazers)  
   Rust userspace WARP/MASQUE proxy client (`AGPL-3.0`) exposing a local SOCKS5 proxy; supports Cloudflare Zero Trust enrollment via `--team` (email OTP, service token, JWT) across Linux, macOS, Android/Termux, and OpenWrt.
 
-- **[Pritunl Client](https://github.com/pritunl/pritunl-client)** [![GitHub stars](https://img.shields.io/github/stars/pritunl/pritunl-client?style=social&color=white)](https://github.com/pritunl/pritunl-client/stargazers)  
+- **[Pritunl Client](https://github.com/pritunl/pritunl-client)** [![GitHub_Stars](https://img.shields.io/github/stars/pritunl/pritunl-client?style=social&color=white)](https://github.com/pritunl/pritunl-client/stargazers)  
   Open-source cross-platform OpenVPN and WireGuard endpoint client featuring SSO authentication, 2FA integration, and automated profile management for Pritunl enterprise VPN/ZTNA servers.
 
-- **[wireguard-tools](https://github.com/WireGuard/wireguard-tools)** [![GitHub stars](https://img.shields.io/github/stars/WireGuard/wireguard-tools?style=social&color=white)](https://github.com/WireGuard/wireguard-tools/stargazers)  
+- **[wireguard-tools](https://github.com/WireGuard/wireguard-tools)** [![GitHub_Stars](https://img.shields.io/github/stars/WireGuard/wireguard-tools?style=social&color=white)](https://github.com/WireGuard/wireguard-tools/stargazers)  
   Official WireGuard userspace utilities (`wg`, `wg-quick`, `GPL-2.0`) for configuring kernel and userspace WireGuard interfaces on Linux, BSD, and macOS endpoints.
 
-- **[OpenZiti Go SDK (`sdk-golang`)](https://github.com/openziti/sdk-golang)** [![GitHub stars](https://img.shields.io/github/stars/openziti/sdk-golang?style=social&color=white)](https://github.com/openziti/sdk-golang/stargazers)  
+- **[OpenZiti Go SDK (`sdk-golang`)](https://github.com/openziti/sdk-golang)** [![GitHub_Stars](https://img.shields.io/github/stars/openziti/sdk-golang?style=social&color=white)](https://github.com/openziti/sdk-golang/stargazers)  
   SDK for embedding Zero Trust connectivity directly inside Go applications (`Apache-2.0`), enabling apps to dial or bind dark services with x509, JWT, and device posture submission without a separate OS tunnel.
 
-- **[OpenZiti Desktop Edge for Windows](https://github.com/openziti/desktop-edge-win)** [![GitHub stars](https://img.shields.io/github/stars/openziti/desktop-edge-win?style=social&color=white)](https://github.com/openziti/desktop-edge-win/stargazers)  
+- **[OpenZiti Desktop Edge for Windows](https://github.com/openziti/desktop-edge-win)** [![GitHub_Stars](https://img.shields.io/github/stars/openziti/desktop-edge-win?style=social&color=white)](https://github.com/openziti/desktop-edge-win/stargazers)  
   Native Windows Zero Trust endpoint client (`Apache-2.0`) for OpenZiti networks, supporting MFA enrollment, posture checks, and transparent service interception.
 
-- **[cl-ztna](https://github.com/cl-03/cl-ztna)** [![GitHub stars](https://img.shields.io/github/stars/cl-03/cl-ztna?style=social&color=white)](https://github.com/cl-03/cl-ztna/stargazers)  
+- **[cl-ztna](https://github.com/cl-03/cl-ztna)** [![GitHub_Stars](https://img.shields.io/github/stars/cl-03/cl-ztna?style=social&color=white)](https://github.com/cl-03/cl-ztna/stargazers)  
   Zero Trust Network Access desktop client implemented in Common Lisp, compatible with the Chint Trusted Access protocol with TLS/DTLS tunneling, TAP integration, split DNS, and Windows GUI support.
 
 ---
@@ -153,7 +153,7 @@ Contributions are welcome! Help keep this list accurate and up to date:
 
 1. **Fork** this repository.
 2. **Edit** `README.md` following the existing SaaS table columns or Open-Source star-sorted list format.
-3. **Include** the official project/product link, a concise factual description, and verified pricing/free-tier details (for SaaS) or a `style=social&color=white` star badge linking to `/stargazers` (for Open-Source).
+3. **Include** the official project/product link, a concise factual description, and verified pricing/free-tier details (for SaaS) or a `style=social&color=white` Stars_Badge linking to `/stargazers` (for Open-Source).
 4. **Submit a Pull Request** with a brief summary of your addition or update.
 
 ---
